@@ -75,8 +75,8 @@ while True:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/dealflow-ai.git
-cd dealflow-ai
+(https://github.com/rafique123-bot/dealflow-ai-agent)
+cd dealflow-ai-agent
 ```
 
 ### 2. Create a Virtual Environment
